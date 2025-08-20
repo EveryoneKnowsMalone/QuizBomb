@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--radius: 12px;
+}
+
+.card {
+	@apply bg-slate-900/70 backdrop-blur border border-slate-800 rounded-xl shadow-xl;
+}
+
+.btn {
+	@apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-semibold transition-colors;
+}
+
+.btn-primary {
+	@apply btn bg-brand hover:bg-brand-dark text-white;
+}
+
+.btn-outline {
+	@apply btn border border-slate-700 text-slate-100 hover:bg-slate-800;
+}
+
+.input {
+	@apply w-full rounded-lg bg-slate-900 border border-slate-800 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-brand/40;
+}
+
+
